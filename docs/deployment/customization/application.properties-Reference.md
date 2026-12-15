@@ -475,10 +475,12 @@ CIViC integration can be turned on or off with the following property (default: 
 show.civic=true|false
 ```
 
-The CIViC API url is set to https://civic.genome.wustl.edu/api/ by default. It can be overridden using the following property:
+The frontend sends gene and variant queries to the [CIViC v2 GraphQL API](https://griffithlab.github.io/civic-v2/).
+To override the default endpoint shown below, set `civic.url` to the GraphQL endpoint of your instance or proxy.
+For compatibility, a URL ending in `/api` or `/api/` resolves to `/api/graphql` on the same instance.
 
 ```
-civic.url=
+civic.url=https://civicdb.org/api/graphql
 ```
 
 ## Genome Nexus Integration
